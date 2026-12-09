@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.0" tiledversion="1.1.6" orientation="orthogonal" renderorder="right-down" width="58" height="38" tilewidth="64" tileheight="64" infinite="0" nextobjectid="133">
+ <tileset firstgid="1" source="t64Moon_new.tsx"/>
+ <tileset firstgid="226" source="t64_new.tsx"/>
+ <layer name="tilebg" width="58" height="38">
+  <data encoding="base64" compression="gzip">
+   H4sIAAAAAAAAE+2WUQrDIAxAczAPH9jvGHOMsQ12lxW2gKba2U4NpnkQrC2SPKJSAMMwtnBmoQ3y8plnDd45Rw9z15FJ9Y370vwuVGMNeD+5N+/zTabMv0n1LZzzb1eZMqvgYX4mc/v5KVRjDbhb6t7VwAPy51EbpyleUxyDd1r6aBiGHg4L3y7dqmhPzhNhH57acvNcCJ8+UriOuWuAwXO4H395tqSHJ4U2zxDtnvgdlzx7UpIbN6ylNdKedLet8eR7bI1naa4WuMLcCHG9Jf0J14zyD4AQ12ye+TUjgBDvWULy/mwF/ycrPdsj4tiomT04GoaxjTflOBxQcCIAAA==
+  </data>
+ </layer>
+ <layer name="tile" width="58" height="38">
+  <data encoding="base64" compression="gzip">
+   H4sIAAAAAAAAE+1Z204UQRCtn/ABBX+CN5RExReSJRr1bRNd7/AdzgavEBTEqB9rn/ScTFlbs9MD3TNs9CQnsLszPXW6qquqe0T+Ywi8CXxh+HpUi/IC+l4G7gXeDpzWf3fr/1/J6mvekKiJfBZ4L/CpRJ1aN3hzHDMvjX2JOqBvZn57HrgjUTP1vh3SuEygLx8nXPtEmrheNZ9uS4zNRwnXrkn0K/x+vaRRBQCdiEWr84bEvLM+uEVlMBF/zdF3Dwa3qBy2JK451I4u/7H+rNr6JKDVi1/ivjT1Va9PxLedmw8lDMwI1BCdX+C7A4n62C/cMvesmXs+BX4taGNusN6wP/BqaxuqAvZ8KTAmAD/t1Jz1uK+UPzF3y7Qi9tbN57Ye1VtrF7UpN6qWcZkXEXOsDYxFrLVrzj12rV0EJf15GvjZfM/8qfs59AR6zZXagwzhTx17Nn+y9kMj6gP12hzq4XvgSeA7WZxT4Ff9G1jKn1pnSuxBP/ZdqTmGGr8F/ki0KTfa1mcuaI2HsuhP7cfS/jx1ngX+vOTY1DiXqDHVn0eSvy8s7U+MTY0gdHvrk2BOT9nn9bUjRaeNrxPz+Xfi+B/N78h7Ol/jbAI57mGCTanYcOzgs3W9txrfS+OnZVoRt3NnfA3oQj1GjUK9ntbMuZ/bFl+nzrltGskurWLG514Ec0ldrFM8J0s5g+mDfWUvnou9RVfNrxx2gdfoXoe1WNdhMnfMbgYe13ZM6s9dZ1RdOm3MI3Z1najM+Oi77Jlvzhw0kWb+jmvbWP/b+gTaDFvPFDW8PkP3lbjXnrFAK895dT+dCzhnxBzuOc8GvP2Hp60LzLGMWzzPxgzmGHGc0kP2BXyq59E+u6sHPK/ZB5WUqY9d4L4Ec9wWL/rd0Lmitz65X0UsIM5tjzWX5edIJYGYmTnfM/fT35gL5i0SPdqBNOdAzJfMp1NzP/evY+hsg85V+v0XtR7JYu3DdbouIF6w5u7I3+9Yrtq5LnKVrm3Ue+Z8l5IvqfuqQcefrXOasB3xf3ccM7OBtZWxxxjuc165auA7zdnIdvwL+ANVPq70cCIAAA==
+  </data>
+ </layer>
+ <objectgroup name="objects">
+  <object id="3" name="sp_p" x="992" y="1442"/>
+  <object id="89" name="sp_p" x="1088" y="1024"/>
+  <object id="90" name="sp_p" x="1599" y="736"/>
+  <object id="91" name="sp_p" x="2338" y="992"/>
+  <object id="92" name="sp_p" x="2016" y="447"/>
+  <object id="93" name="sp_p" x="2911" y="1310"/>
+  <object id="95" name="wp_p" x="3167" y="663">
+   <properties>
+    <property name="weapon" value="m93ba"/>
+   </properties>
+  </object>
+  <object id="96" name="wp_p" x="2272" y="472">
+   <properties>
+    <property name="weapon" value="phasr"/>
+   </properties>
+  </object>
+  <object id="97" name="wp_p" x="2560" y="1077">
+   <properties>
+    <property name="weapon" value="huntingpistol,m14"/>
+   </properties>
+  </object>
+  <object id="98" name="wp_p" x="1831" y="1047">
+   <properties>
+    <property name="weapon" value="huntingpistol,m14"/>
+   </properties>
+  </object>
+  <object id="100" name="wp_p" x="3008" y="1489">
+   <properties>
+    <property name="weapon" value="huntingpistol,m14"/>
+   </properties>
+  </object>
+  <object id="101" name="wp_p" x="2341" y="728">
+   <properties>
+    <property name="weapon" value="huntingpistol,m14"/>
+   </properties>
+  </object>
+  <object id="102" name="wp_p" x="3039" y="1077">
+   <properties>
+    <property name="weapon" value="magnum,m16"/>
+   </properties>
+  </object>
+  <object id="104" name="wp_p" x="1920" y="2008">
+   <properties>
+    <property name="weapon" value="magnum,m16"/>
+   </properties>
+  </object>
+  <object id="105" name="wp_p" x="1024" y="1270">
+   <properties>
+    <property name="weapon" value="huntingpistol,m14"/>
+   </properties>
+  </object>
+  <object id="106" name="wp_p" x="1696" y="1398">
+   <properties>
+    <property name="weapon" value="smaw,sawgun"/>
+   </properties>
+  </object>
+  <object id="107" name="wp_p" x="3104" y="1206">
+   <properties>
+    <property name="weapon" value="emp"/>
+   </properties>
+  </object>
+  <object id="108" name="wp_p" x="2880" y="663">
+   <properties>
+    <property name="weapon" value="gasnade,empnade"/>
+   </properties>
+  </object>
+  <object id="109" name="wp_p" x="2112" y="1687">
+   <properties>
+    <property name="weapon" value="gasnade,empnade"/>
+   </properties>
+  </object>
+  <object id="110" name="wp_p" x="1888" y="1399">
+   <properties>
+    <property name="weapon" value="fragnade,proxynade"/>
+   </properties>
+  </object>
+  <object id="111" name="wp_p" x="1503" y="1398">
+   <properties>
+    <property name="weapon" value="fragnade,proxynade"/>
+   </properties>
+  </object>
+  <object id="112" name="wp_p" x="2048" y="918">
+   <properties>
+    <property name="weapon" value="gasnade,empnade"/>
+   </properties>
+  </object>
+  <object id="113" name="wp_p" x="1152" y="1431">
+   <properties>
+    <property name="weapon" value="gasnade,empnade"/>
+   </properties>
+  </object>
+  <object id="114" name="wp_p" x="2256" y="1461">
+   <properties>
+    <property name="weapon" value="gasnade,empnade"/>
+   </properties>
+  </object>
+  <object id="115" name="wp_p" x="2640" y="1206">
+   <properties>
+    <property name="weapon" value="healthpack"/>
+   </properties>
+  </object>
+  <object id="116" name="wp_p" x="1488" y="1718">
+   <properties>
+    <property name="weapon" value="healthpack"/>
+   </properties>
+  </object>
+  <object id="121" name="wp_p" x="1447" y="1943">
+   <properties>
+    <property name="weapon" value="huntingpistol,m14"/>
+   </properties>
+  </object>
+  <object id="122" name="wp_p" x="2527" y="1910">
+   <properties>
+    <property name="weapon" value="magnum,m16"/>
+   </properties>
+  </object>
+  <object id="123" name="ctf_sp_1" x="993" y="791"/>
+  <object id="124" name="ctf_sp_2" x="2976" y="928"/>
+  <object id="125" name="fp_b_1" x="928" y="1280">
+   <properties>
+    <property name="sprite" value="flagStationBlue"/>
+   </properties>
+  </object>
+  <object id="126" name="fp_1" x="928" y="1212"/>
+  <object id="127" name="fp_b_2" x="3087" y="1088">
+   <properties>
+    <property name="sprite" value="flagStationOrange"/>
+   </properties>
+  </object>
+  <object id="128" name="fp_2" x="3087" y="1020"/>
+  <object id="129" name="ctf_sp_1" x="1280" y="771"/>
+  <object id="130" name="ctf_sp_1" x="1406" y="1220"/>
+  <object id="131" name="ctf_sp_2" x="2813" y="1283"/>
+  <object id="132" name="ctf_sp_2" x="2628" y="901"/>
+ </objectgroup>
+</map>

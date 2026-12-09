@@ -1,0 +1,208 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.0" tiledversion="1.1.5" orientation="orthogonal" renderorder="right-down" width="50" height="40" tilewidth="64" tileheight="64" infinite="0" nextobjectid="68">
+ <tileset firstgid="1" source="t64Desert_new.tsx"/>
+ <layer name="tilebg" width="50" height="40">
+  <data encoding="base64" compression="gzip">
+   H4sIAAAAAAAAE+1Y21JCMQzsP/nBwjsDfoSOV/QwoCLgv3gydoc1pGnq5cnuTF562iSbpGkgpY6Ojo6Ojo7/hrkjA8lL4fxslNe8x9NlyU98XpFvEf+HfGZb0PmsdFp6ZW05yvsoD7/AxbLJtg+jnKfP+K6MvTej3GVds/Q1F0PhzJD1Lka5HOWa9g6N/oM322RdkE3mauVD19iM9pZig2+7zEPbh7RwsPzTskvHXHh+bTOPt8JeXkMutH3e04I1ndW2V2RvX9ijRXJyXtnPuVhX9EZh5fTMEa+uUINz8q+Ui5ljn+9UFJYO6SFPqX4nrPztSPdj+uxDkRiV8tvCQ8dqmsW6E0vyjfsQuAsmWTQf7AVX3dOseLbwYJG7epuOfVDflYsse/UNvZfPytqV4gOupV6PNdzLRSMHq0YsjuBRqmt9fpuObwujdn4b5KHrIiqI8T7Zfa5WH5Msujdb58TWtcPBmjE8fVaMa+8J3zeNReZRs1N72z0eUU7R87jTch94fhFwTj37LTwi+iLrvCZvCWqc11GbbwHbVj7BYR4473E6JPu91vqQC2tmkNqcBmLD71Erj9o7tUmn77UXR/Qma66UXvyejrN7JBfMpVZD+H20N/bgnpfiyPZ5JvDmnYnau8rxqoG56FqBrwKvhkv5ZPucC20D63eZh45NlAdz2aTTOQE5seYkL5fco/ib16+texbhoWH5pX+zopZ5vvLuxbqwp5ZPfPspWJ/0yPt0Oltwjtgf7i/cCyK98bu/oVr4gBP4oC51vfP/J6XfhaU6+s1cWBys/xWQI3njeC7XNa3nYq4//vYX8PqjFu2z5qFzAuDO/xUi834J4pf1f5bwa4lHR0fH9/ABD1GfukAfAAA=
+  </data>
+ </layer>
+ <layer name="tile" width="50" height="40">
+  <data encoding="base64" compression="gzip">
+   H4sIAAAAAAAAE+1Y2U4UURCtj8AFBaLG7cElCiJhVQkqhkXEuAujAsoH6LtxNAGX4IKQ6Md6j3NP+kzN7ekeROWBSirT3XerOrXeMdulXdqlf0FXA1937/cD3wn8wI3tVLoY+G7ge4GPBz4U3x8HHgv8KI7tFH2A8TXLZDkX+GjgC4EHA3cL6zt06bGaPqetpmdfXH8y7nEi8Pm/JDdwBr7HLMP4lNWwxblnA09FWXtE5m73LcW9VtN/3H07ss36XIznKKZ5MpFVJtpjw815mJij3BP1OWw1P1T7b1UHj7WXV+XIw74ax4pw0HHqCj+k/fu2qINiuxHPUbmnrFGG+cBz8fdK4ErgT4FH4/toHFcf5PP3wG8Cf46/4E2Ro7cFXW5YvS9Rrm9ub8VuMs6rlDwD9CTu6zEBTlU5d1LmDLagy5BlOA3I91Wrx5IYtSp/nj6KS7VgvIwuL+Jc6sA8u5LYe8DK0UrxFOsXWeGHBwMvujMrgW9bpsuZnL06rWa72fj+wzJf+hJ4IfCy278MVYun/CboQmyAJ/RCXGq+mrBM31s5+3Btahyy0Icxhzo102sp8P7AewPvazLPU5tl8aBx+TOO0ybPE2thi3E3Dp9aEz1eN+GXTv5nVp+zmesWEvrQd7luTGRJ2XJYxrvc2IjV5z71J+rBXIp4r1jNZ/ms1G/5NQUyzsrcVwX4UI+PlvnWkOzrbUKf4tnUk/usW2ukcevr/HRiPuOY2MzFNTz/nTXWFeZrykp/1Dx+M46tlpAZ/pCKEy+b2s7noxRhneJHnRDrWo8Rz53W2OMAxxRmStAdvg5/JtaM/zLxTPtj/tO4D5/z1qtOjHViPmT1OkAmXxcQhxvuG2PA97hTbv1SlA326ojfOi2roYg3rXOTifNTxHiGvLDHhNX3cBqD7y3zR9h0QWShLhoDvrbTX8fi2IH4vd3SuSHVG/j6ASKuag8QbYRchVjaTJxRjfL4/NCstmOMvSIJ9lm0zE7wJ587ScBB68eH+B1yfrUs1mfid/WtvNpbtcyOe3LmqKz0pVTssz+EH6iddD3rCM5NYUTsJ0UP+hrWaSwhZ9OmvEMUxTN9SX01Fb/MZSn5Ne/k4Toi8jAnaX1Uv0HO1npYVMfbrLGf1xwA+VK2pPz+LsX6wXq/JmuGZV5X4lveWagj9An4gq/jbSK33q+0/qXiGOua1XSNj7eyjn059Gacaw9JnyiKAU/+XqT3w1TvojYYl1/OZ/+T8qtOt25GxhA3iiP9GrEK38YdIq8+6f9vWsO97CT6H+O82fxUP0RbUF6t2RPW6AtjMpf5Su2k/qBxUkR5/WUZ0h7K1zvdf87N07xBX2nF59h7dRTMAybNsFA/ZD4r6p9Q9/R+r/Zg/Og9atmy/sjXOMaIrxFlCPtsyD7+DpCyhSfaBrrzTsL6yZya15cTK5xbplei3qwxWkcUP58/WsEGtpmy4vugryndJXTwOUtxwbPitx3/z0CXdUvjkup5vc3z7ifIkWXug38qv5Le0+blmfJrLwHsphNrvRztVp9XNCZ5xvo2yV9E2tNuNZ+ydlyK6y9vl3C79N/oF7ecVPFAHwAA
+  </data>
+ </layer>
+ <objectgroup name="objects">
+  <object id="6" name="sp_p_00" x="603.247" y="852.818">
+   <point/>
+  </object>
+  <object id="7" name="sp_p_01" x="2658.93" y="925.883">
+   <point/>
+  </object>
+  <object id="8" name="sp_p_02" x="469.717" y="1255.35">
+   <point/>
+  </object>
+  <object id="11" name="sp_p_03" x="2897.16" y="1332.57">
+   <point/>
+  </object>
+  <object id="12" name="sp_p_04" x="702.186" y="1842.55">
+   <point/>
+  </object>
+  <object id="13" name="sp_p_05" x="2591.14" y="2003.41">
+   <point/>
+  </object>
+  <object id="14" name="sp_p_06" x="1022.87" y="1219.29">
+   <point/>
+  </object>
+  <object id="15" name="sp_p_07" x="2332.64" y="1264.73">
+   <point/>
+  </object>
+  <object id="16" name="wp_p_00" x="445.639" y="1064.79">
+   <properties>
+    <property name="weapon" value="uzi,tec9,mp5"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="17" name="wp_p_01" x="2816.96" y="1130.38">
+   <properties>
+    <property name="weapon" value="uzi,tec9,mp5"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="18" name="wp_p_02" x="996.43" y="977.582">
+   <properties>
+    <property name="weapon" value="tavor,ak47,xm8"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="19" name="wp_p_03" x="2177.64" y="1056.19">
+   <properties>
+    <property name="weapon" value="ak47,tavor,xm8"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="20" name="wp_p_04" x="575.928" y="1393.59">
+   <properties>
+    <property name="weapon" value="flame,flame,riot"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="21" name="wp_p_05" x="2682.78" y="1455.95">
+   <properties>
+    <property name="weapon" value="flame,flame,riot"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="22" name="wp_p_06" x="572.165" y="1652.49">
+   <properties>
+    <property name="weapon" value="uzi,tec9"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="23" name="wp_p_07" x="2693.46" y="1712.45">
+   <properties>
+    <property name="weapon" value="uzi,tec9"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="24" name="wp_p_08" x="1150.27" y="1904.07">
+   <properties>
+    <property name="weapon" value="riot,huntingpistol"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="25" name="wp_p_09" x="2239.45" y="1964.61">
+   <properties>
+    <property name="weapon" value="riot,huntingpistol"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="26" name="wp_p_10" x="1058.89" y="2060.37">
+   <properties>
+    <property name="weapon" value="xm8,m16"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="27" name="wp_p_11" x="2236.68" y="2119.29">
+   <properties>
+    <property name="weapon" value="xm8,m16"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="28" name="wp_p_12" x="1472.83" y="1551.47">
+   <properties>
+    <property name="weapon" value="aa12,ak47"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="29" name="wp_p_13" x="1658.05" y="1356.45">
+   <properties>
+    <property name="weapon" value="healthpack"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="30" name="wp_p_14" x="1181.71" y="1224.91">
+   <properties>
+    <property name="weapon" value="mp5,aa12"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="31" name="wp_p_15" x="2140.18" y="1288.8">
+   <properties>
+    <property name="weapon" value="mp5,aa12"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="32" name="wp_p_16" x="1641.76" y="1997.23">
+   <properties>
+    <property name="weapon" value="sawgun,emp"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="33" name="fp_b_1" x="350.102" y="1468.73">
+   <properties>
+    <property name="sprite" value="flagStationBlue"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="34" name="fp_b_2" x="2912.22" y="1468.67">
+   <properties>
+    <property name="sprite" value="flagStationOrange"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="35" name="fp_1" x="350.103" y="1441.05">
+   <point/>
+  </object>
+  <object id="36" name="fp_2" x="2913.1" y="1426.38">
+   <point/>
+  </object>
+  <object id="37" name="ctf_sp_1" x="433.303" y="913.771">
+   <point/>
+  </object>
+  <object id="38" name="ctf_sp_2" x="2811.05" y="958.974">
+   <point/>
+  </object>
+  <object id="39" name="wp_p_17" x="1043.19" y="1645.07">
+   <properties>
+    <property name="weapon" value="fragnade,gasnade"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="41" name="wp_p_18" x="2020.43" y="1484.59">
+   <properties>
+    <property name="weapon" value="fragnade,gasnade"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="43" name="wp_p_19" x="540.26" y="879.027">
+   <properties>
+    <property name="weapon" value="fragnade,gasnade,proxynade"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="44" name="wp_p_20" x="2719.49" y="940.344">
+   <properties>
+    <property name="weapon" value="fragnade,gasnade,proxynade"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="45" name="wp_p_21" x="1631.53" y="844.876">
+   <properties>
+    <property name="weapon" value="smaw,m93ba,m16,rg6"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="46" name="wp_p_22" x="1696.14" y="2251.32">
+   <properties>
+    <property name="weapon" value="boosttank"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="49" name="ctf_sp_1" x="584.474" y="1803.03">
+   <point/>
+  </object>
+  <object id="50" name="ctf_sp_2" x="2368.42" y="1963.82">
+   <point/>
+  </object>
+ </objectgroup>
+</map>
