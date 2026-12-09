@@ -1,0 +1,171 @@
+<?xml version='1.0' encoding='UTF-8' standalone='yes' ?>
+<map version="1.2" orientation="orthogonal" renderorder="right-down" width="30" height="30" tilewidth="64" tileheight="64" nextobjectid="99">
+  <tileset source="t64_new.tsx" firstgid="1" />
+  <layer name="tilebg2" width="30" height="30">
+    <data encoding="base64" compression="gzip">
+   H4sIAAAAAAAAAO3VQQqAMAxE0d7/dPZGbhTK0NBEf42LDGQhBV8Hq7ZWqfwnxzVfWX0w9Zq2dNTesYfxfpanax1yvUP29XbUeZuol+Xea4S76jc7d4T7pDPpzizrHSPdyOxws86zZy+kq9/CzL7W/4lyPc+U7Bv1KLdSqaxzAjYqNlcQDgAA
+  </data>
+  </layer>
+  <layer name="tilebg" width="30" height="30">
+    <data encoding="base64" compression="gzip">
+   H4sIAAAAAAAAAGNgGAWjYBTQGhwmQ88BEtRewoHJtReXeaP2jto7au+ovaP2jto7GO0dBaNgFJAPADLOEzkQDgAA
+  </data>
+  </layer>
+  <layer name="tile" width="30" height="30">
+    <data encoding="base64" compression="gzip">
+   H4sIAAAAAAAAAO2V2UoDUQyG8xYKLigo4pVCCyIUBYsXYp2KijdCbbUKPoC9F6u27rZi3Z/VhCZMGs45HZcrmcBH52xJTuafFCC11ADmkAlkEhlHppBpft5GVv8w1iEyiMwjM0iE5JAMsouUkDUez3IOY7/IgeLtI1lkxcRaQspqbwXJcw45PkM5UC0GkOFAnAvk1EGDY+VNLLIacmzmKpxXqY9Psbonn1szpjocIXt8jyEeEwdm753HZ93xfGP2yJj8U92p1lLzIlJQ4x2kCnFd740vGbvinkO3Fs9mfhG67znDbKqzW2qe2DBnn9jnWSCuNZlfML6Lak+B57L8u57QZ5I94nsZeu8qRnfW9U8a9xF6NfeKvEFcGzLSagl67ypGeZHuy2qO3tk78mJ8tzw5WCM9WK2GjDRv9anNdV9fflTfap/40msi8NfvO/elNa2pUZ7XfWNErecS+LPPovmGGrcg7n9Wy2L2O6b7yrcofct+m/aZ7NKsnRh0f6w51rU/7atf3KZZs1r1mWhe+2uaPa64V8gD0oZYZzZf0g/1Z+nThNUbnREdtdnndSAu2afnLqJX/R613kJ6//DEqnvOUKwOxP8J0rO0dulXenfE8TsBfzqu/B+4aAfWfnJG98DUUvsv9gWJS6u9EA4AAA==
+  </data>
+  </layer>
+  <objectgroup name="objects">
+    <object name="wp_p_00" id="46" x="290" y="609.579">
+      <point />
+      <properties>
+        <property name="weapon" value="tavor,mp5" />
+      </properties>
+    </object>
+    <object name="wp_p_01" id="47" x="1632.5" y="627.5">
+      <point />
+      <properties>
+        <property name="weapon" value="tavor,mp5" />
+      </properties>
+    </object>
+    <object name="wp_p_02" id="48" x="290" y="822.5">
+      <point />
+      <properties>
+        <property name="weapon" value="uzi,tec9,flame" />
+      </properties>
+    </object>
+    <object name="wp_p_03" id="49" x="1632.5" y="820">
+      <point />
+      <properties>
+        <property name="weapon" value="uzi,tec9,flame" />
+      </properties>
+    </object>
+    <object name="wp_p_04" id="50" x="288.848" y="1268.88">
+      <point />
+      <properties>
+        <property name="weapon" value="uzi,tec9,magnum" />
+      </properties>
+    </object>
+    <object name="wp_p_05" id="51" x="1636.3" y="1267.64">
+      <point />
+      <properties>
+        <property name="weapon" value="uzi,tec9,magnum" />
+      </properties>
+    </object>
+    <object name="wp_p_06" id="52" x="225" y="1455.21">
+      <point />
+      <properties>
+        <property name="weapon" value="riot,tavor,fragnade" />
+      </properties>
+    </object>
+    <object name="wp_p_07" id="53" x="1700" y="1457.5">
+      <point />
+      <properties>
+        <property name="weapon" value="riot,tavor,fragnade" />
+      </properties>
+    </object>
+    <object name="wp_p_08" id="54" x="818.091" y="530.957">
+      <point />
+      <properties>
+        <property name="weapon" value="gasnade,proxynade,fragnade,healthpack" />
+      </properties>
+    </object>
+    <object name="wp_p_09" id="55" x="1097.67" y="531.282">
+      <point />
+      <properties>
+        <property name="weapon" value="fragnade,gasnade,proxynade,healthpack" />
+      </properties>
+    </object>
+    <object name="wp_p_10" id="56" x="162.5" y="945">
+      <point />
+      <properties>
+        <property name="weapon" value="fragnade,machete,riot" />
+      </properties>
+    </object>
+    <object name="wp_p_11" id="57" x="1762.5" y="947.5">
+      <point />
+      <properties>
+        <property name="weapon" value="fragnade,machete,riot" />
+      </properties>
+    </object>
+    <object name="wp_p_12" id="58" x="960" y="1292.5">
+      <point />
+      <properties>
+        <property name="weapon" value="mp5,tavor,gdeagle" />
+      </properties>
+    </object>
+    <object name="wp_p_14" id="60" x="962.5" y="1010">
+      <point />
+      <properties>
+        <property name="weapon" value="ak47,xm8" />
+      </properties>
+    </object>
+    <object name="wp_p_15" id="61" x="960.373" y="435">
+      <point />
+      <properties>
+        <property name="weapon" value="smaw,aa12,sawgun" />
+      </properties>
+    </object>
+    <object name="sp_p_00" id="62" x="347.106" y="621.048">
+      <point />
+    </object>
+    <object name="sp_p_01" id="64" x="1571.17" y="610.108">
+      <point />
+    </object>
+    <object name="sp_p_02" id="65" x="257.5" y="1065">
+      <point />
+    </object>
+    <object name="sp_p_03" id="66" x="1662.5" y="1070">
+      <point />
+    </object>
+    <object name="sp_p_04" id="67" x="305.045" y="1447.63">
+      <point />
+    </object>
+    <object name="sp_p_05" id="68" x="1612.97" y="1447.89">
+      <point />
+    </object>
+    <object name="fp_b_1" id="69" x="223.977" y="830.36">
+      <point />
+      <properties>
+        <property name="sprite" value="flagStationBlue" />
+      </properties>
+    </object>
+    <object name="fp_b_2" id="70" x="1694.45" y="831.578">
+      <point />
+      <properties>
+        <property name="sprite" value="flagStationOrange" />
+      </properties>
+    </object>
+    <object name="fp_1" id="71" x="223.9" y="787.86">
+      <point />
+    </object>
+    <object name="fp_2" id="72" x="1694.41" y="799.194">
+      <point />
+    </object>
+    <object name="wp_p_16" id="74" x="482.5" y="1075">
+      <point />
+      <properties>
+        <property name="weapon" value="fragnade,flame,flame" />
+      </properties>
+    </object>
+    <object name="wp_p_17" id="75" x="1437.5" y="1077.5">
+      <point />
+      <properties>
+        <property name="weapon" value="fragnade,flame,flame" />
+      </properties>
+    </object>
+    <object name="ctf_sp_1" id="76" x="157.144" y="563.082">
+      <point />
+    </object>
+    <object name="ctf_sp_2" id="77" x="1766.97" y="565.014">
+      <point />
+    </object>
+    <object name="ctf_sp_2" id="78" x="1571.29" y="1070.15">
+      <point />
+    </object>
+    <object name="ctf_sp_1" id="79" x="351.887" y="1069.06">
+      <point />
+    </object>
+  </objectgroup>
+</map>
